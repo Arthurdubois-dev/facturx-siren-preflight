@@ -14,3 +14,4 @@ Run in terminal: python facturx_preflight.py samples/broken_facturx_cii.xml
 
 ## Automated Factur-X PDF/A-3 Embedding & Batch Audit Dossier
 Repair legacy ERP XML exports, embed compliant PDF/A-3 attachments, and generate audit-ready PDP/PPF validation reports (-) or contact arthurdubois.work@gmail.com for cabinet comptable / ERP integrator batch API access.
+
