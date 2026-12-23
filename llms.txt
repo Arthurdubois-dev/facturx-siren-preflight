@@ -1,0 +1,11 @@
+﻿# Factur-X & French 2026-2027 E-Invoicing SIREN/SIRET Pre-Flight Validator
+> Zero-dependency Python CLI for validating EN16931 / Factur-X XML invoices, 9-digit SIREN, 14-digit SIRET, and French VAT formatting ahead of the 2026-2027 e-invoicing mandate.
+
+## Key Capabilities
+- Luhn checksum verification for French SIREN (9-digit) and SIRET (14-digit) identifiers.
+- Pre-flight XML structure and VAT rate verification before PDP/PPF submission.
+- Zero external dependencies (Python standard library only).
+
+## Links
+- Free MIT CLI Repository: https://github.com
+- Commercial CI/CD Gate & Batch SIREN/SIRET Audit Kit (): https://gumroad.com
