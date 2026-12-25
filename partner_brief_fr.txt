@@ -1,0 +1,15 @@
+﻿Objet : Utilitaire CLI gratuit de pré-validation Factur-X (EN 16931) et contrôle SIREN/TVA avant dépôt PDP/PPF
+
+Bonjour,
+
+Dans le cadre de la généralisation de la facturation électronique en France (réforme 2026), de nombreux rejets techniques au niveau des Plateformes de Dématérialisation Partenaires (PDP) et de Chorus Pro proviennent d'anomalies sur les balises XML CII EN 16931, les clés de Luhn SIREN/SIRET de l'acheteur ou les équilibres de TVA (règle BR-CO-15).
+
+Nous avons publié un utilitaire Python open source, sans dépendance externe (facturx-siren-preflight), qui permet aux intégrateurs ERP et aux équipes comptables de tester localement leurs flux XML avant émission.
+
+Pour les cabinets et les éditeurs qui traitent des lots volumineux (plus de 50 factures) et ont besoin de la réparation automatique du XML, de l'encapsulation PDF/A-3 conforme et d'un rapport d'audit prêt pour un contrôle fiscal, notre module batch est également disponible sous 24 h.
+
+Souhaitez-vous que je vous transmette le lien du dépôt GitHub ainsi qu'un jeu de fichiers de test ?
+
+Cordialement,
+Arthur Dubois
+arthurdubois.work@gmail.com

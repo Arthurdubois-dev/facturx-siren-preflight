@@ -1,0 +1,49 @@
+﻿captured_utc,query,state,title,author,updated_at,url
+2026-12-21,factur-x xml,open,[29.2] [E-Document] Read ZUGFeRD and Factur-X PDFs from embedded XML,djukicmilica,2026-12-21T09:51:14Z,https://github.com/microsoft/BCApps/pull/15558
+2026-12-21,factur-x xml,open,docs: document the invoice features,RentnerKev,2026-12-21T09:50:10Z,https://github.com/RentnerKev/RentnerPDF/pull/409
+2026-12-21,factur-x xml,open,chore: add an e-invoice variant to the S8 benchmark,RentnerKev,2026-12-21T09:50:05Z,https://github.com/RentnerKev/RentnerPDF/pull/410
+2026-12-21,factur-x xml,open,"Document invoice inspection, comparison, and validation",RentnerKev,2026-12-21T09:45:40Z,https://github.com/RentnerKev/RentnerPDF/issues/374
+2026-12-21,factur-x xml,open,chore(deps): bump the npm-major group across 1 directory with 3 updates,dependabot[bot],2026-12-21T09:43:57Z,https://github.com/deepagents-ai/agent-backend/pull/146
+2026-12-21,factur-x xml,closed,chore(deps): bump the production-npm group with 3 updates,dependabot[bot],2026-12-21T08:48:36Z,https://github.com/barzoj/somtoday-mcp/pull/109
+2026-12-21,factur-x xml,closed,[OpenSpec] 2026-07-13-facturx-cii-conformance,github-actions[bot],2026-12-21T08:21:36Z,https://github.com/ConductionNL/shillinq/issues/805
+2026-12-21,factur-x xml,closed,[OpenSpec] 2026-07-12-add-invoice-pdf-export-with-ubl-peppol-support,github-actions[bot],2026-12-21T08:21:16Z,https://github.com/ConductionNL/shillinq/issues/799
+2026-12-21,factur-x xml,open,Add Zhangxiancheng63/facturcheck-mcp (EN 16931 / ZUGFeRD / XRechnung MCP server),Zhangxiancheng63,2026-12-21T08:15:16Z,https://github.com/punkpeye/awesome-mcp-servers/pull/24092
+2026-12-21,factur-x xml,closed,Preserve cents across invoice line order with exact BigInteger sums,dariuszparys,2026-12-21T08:01:17Z,https://github.com/dariuszparys/raitung/pull/197
+2026-12-21,dolibarr facturx,open,FIX: [einvoicing] A received Factur-X with a cross-reference stream no longer exhausts the memory,FHenry,2026-12-18T09:11:35Z,https://github.com/Dolibarr/dolibarr-community-modules/pull/1205
+2026-12-21,dolibarr facturx,open,"NEW #1094 [einvoicing] Embed the files of an ""E-invoice attachments"" tab as supporting documents (BG-24)",daGrumpf-bxp,2026-12-17T15:55:30Z,https://github.com/Dolibarr/dolibarr-community-modules/pull/1106
+2026-12-21,dolibarr facturx,open,"[einvoicing] Embed the files attached to a customer invoice in the generated CII (BG-24), excluding the invoice's own documents",ABISEsalink,2026-12-14T06:39:37Z,https://github.com/Dolibarr/dolibarr-community-modules/issues/1094
+2026-12-21,dolibarr facturx,open,[18.0] account_invoice_facturx: BR-FX-EN-04 Schematron failure - BT-72 (delivery date) missing from CII-XML,MartinHeisig,2026-12-13T21:24:56Z,https://github.com/OCA/edi/issues/1321
+2026-12-21,dolibarr facturx,open,Implement FacturX/XRechnung/ZUGFeRD for upcoming obligation to issue and receive electronic invoices,bastolino,2026-12-10T05:31:44Z,https://github.com/Dolibarr/dolibarr/issues/30078
+2026-12-21,dolibarr facturx,closed,fix: [einvoicing] in some case gzuncompress failed for decodeFilterFlateDecode,FHenry,2026-12-02T09:05:15Z,https://github.com/Dolibarr/dolibarr-community-modules/pull/1279
+2026-12-21,dolibarr facturx,closed,fix: in some case gzuncompress failed for decodeFilterFlateDecode,FHenry,2026-11-27T11:07:15Z,https://github.com/Dolibarr/dolibarr/pull/41527
+2026-12-21,dolibarr facturx,open,[einvoicing] The e-invoice file of an already transmitted invoice is rewritten on payment,Daoud-mohamed,2026-11-23T14:03:08Z,https://github.com/Dolibarr/dolibarr-community-modules/issues/1265
+2026-12-21,dolibarr facturx,open,FIX #1265 [einvoicing] Keep the e-invoice of a transmitted invoice when its PDF is rebuilt,daGrumpf-bxp,2026-11-23T14:02:32Z,https://github.com/Dolibarr/dolibarr-community-modules/pull/1266
+2026-12-21,dolibarr facturx,closed,typo in einvoicing/vendor/horstoeko/zugferd/src/ZugferdPdfWriter.php,casta,2026-11-14T22:33:26Z,https://github.com/Dolibarr/dolibarr-community-modules/issues/1236
+2026-12-21,chorus pro xml,open,[A2→A3][RESEARCH-ONLY] 2026-11-04 Chat discovery shortlist — verified public sources / pending native intake,wscha231,2026-12-21T08:31:13Z,https://github.com/wscha231/r1000-quant-engine/issues/719
+2026-12-21,chorus pro xml,open,need:39816076bd1ded68,rimarcho[bot],2026-12-21T08:21:19Z,https://github.com/ToumanLin/RimArcho/issues/95
+2026-12-21,chorus pro xml,closed,chore(upstream): catch up to saas-19.3 aeaf6d6ac9df and absorb Dependabot updates,elio-usl,2026-12-21T07:57:19Z,https://github.com/unstaticlabs/odoo/pull/665
+2026-12-21,chorus pro xml,closed,[FIX] account_edi_ubl_cii: uses siret on facturx,fw-bot,2026-12-20T13:45:32Z,https://github.com/odoo/odoo/pull/307337
+2026-12-21,chorus pro xml,closed,Import songs and slides from other presenter apps (drag and drop),UncleKraken,2026-12-20T00:11:29Z,https://github.com/UncleKraken/hosanna-live/pull/5
+2026-12-21,chorus pro xml,open,[FIX] account_edi_ubl_cii: uses siret on facturx,fw-bot,2026-12-18T10:25:57Z,https://github.com/odoo/odoo/pull/310353
+2026-12-21,chorus pro xml,closed,[FIX] account_edi_ubl_cii: uses siret on facturx,fw-bot,2026-12-17T17:46:27Z,https://github.com/odoo/odoo/pull/307801
+2026-12-21,chorus pro xml,open,"Edit chord charts, tabs and lyrics on the page, with key, tuning and chord pattern (WYSIWYG)",jacob-delgado,2026-12-17T02:32:36Z,https://github.com/jacob-delgado/practicekit/issues/489
+2026-12-21,chorus pro xml,open,MS-SOROK-G4-HQ ↔ LS-SOROK-G4-HQ — continuing coordination channel,maidiu,2026-12-16T23:41:13Z,https://github.com/maidiu/rawlsing/issues/1454
+2026-12-21,en16931 siren,open,chore(deps): bump the maintenance group across 1 directory with 43 updates,dependabot[bot],2026-12-18T05:24:28Z,https://github.com/lacombechristophe/freelio/pull/41
+2026-12-21,en16931 siren,closed,chore(deps): bump the maintenance group across 1 directory with 42 updates,dependabot[bot],2026-12-18T05:17:22Z,https://github.com/lacombechristophe/freelio/pull/40
+2026-12-21,en16931 siren,closed,feat(intl): signing profiles per country and the EN 16931 e-invoice,pedroseibel,2026-12-15T04:22:47Z,https://github.com/CalibraFacil/calibrafacil/pull/469
+2026-12-21,en16931 siren,open,"Suivi d'audit de #894 (FE-2d-3a, modèle canonique et signal)",OrizonLab,2026-12-14T19:48:59Z,https://github.com/OrizonLab/iris/issues/895
+2026-12-21,en16931 siren,closed,FE-2d-3a : modèle canonique EN16931 et signal des données obligatoires manquantes,OrizonLab,2026-12-14T14:33:21Z,https://github.com/OrizonLab/iris/pull/894
+2026-12-21,en16931 siren,closed,"feat(documents): e-invoicing -- Factur-X / CII / UBL parse, EN 16931 validation, extraction and CII generation",baylitoo,2026-12-14T10:42:25Z,https://github.com/baylitoo/slm_benchmark/pull/755
+2026-12-21,en16931 siren,closed,"FE-2d-2 : identité (SIREN selon le type de client, un préfixe par année, IBAN, BIC et TVA, signal du type et du pays)",OrizonLab,2026-12-14T09:46:03Z,https://github.com/OrizonLab/iris/pull/888
+2026-12-21,en16931 siren,open,Avis de l'expert-comptable du 06-12-2026 : questions du cabinet sur la facturation électronique (3 non-conformités avant mise en service),OrizonLab,2026-12-13T21:26:05Z,https://github.com/OrizonLab/iris/issues/809
+2026-12-21,en16931 siren,closed,FE-2a-2 : copies figées des identités à l'émission,OrizonLab,2026-12-12T14:50:29Z,https://github.com/OrizonLab/iris/pull/837
+2026-12-21,en16931 siren,closed,docs(mcp): Dec 11 midday supplement - EU/FR B2B Compliance MCP guide,Ben-Home,2026-12-11T18:13:20Z,https://github.com/CorpusIQ/corpusiq-docs/pull/797
+2026-12-21,odoo factur-x,open,Submit Your MCP Servers here,idoubi,2026-12-21T07:03:08Z,https://github.com/chatmcp/mcpso/issues/1
+2026-12-21,odoo factur-x,closed,"[FIX] base,tools: detect PDF/A from its content, not from its header",fw-bot,2026-12-19T20:37:59Z,https://github.com/odoo/odoo/pull/310076
+2026-12-21,odoo factur-x,closed,"[FIX] base,tools: detect PDF/A from its content, not from its header",fw-bot,2026-12-19T20:37:55Z,https://github.com/odoo/odoo/pull/310075
+2026-12-21,odoo factur-x,closed,"[FIX] base,tools: detect PDF/A from its content, not from its header",fw-bot,2026-12-19T17:18:47Z,https://github.com/odoo/odoo/pull/310012
+2026-12-21,odoo factur-x,open,[19.0][ADD] account_edi_ubl_cii_delivery_note_reference: new module,NICO-SOLUTIONS,2026-12-19T15:22:02Z,https://github.com/OCA/edi/pull/1482
+2026-12-21,odoo factur-x,closed,[FIX] account_edi_ubl_cii: retrieve buyer GLN from commercial partner,fw-bot,2026-12-19T13:09:17Z,https://github.com/odoo/odoo/pull/306801
+2026-12-21,odoo factur-x,open,Verify signed Operator dispatch through worker completion and synthetic CRM readback,tmsteph,2026-12-19T02:39:35Z,https://github.com/tmsteph/3dvr-portal/issues/3774
+2026-12-21,odoo factur-x,closed,"[FIX] base,tools: detect PDF/A from its content, not from its header",fw-bot,2026-12-18T17:21:11Z,https://github.com/odoo/odoo/pull/309998
+2026-12-21,odoo factur-x,closed,[FIX] tools: read PDF attachment names that are not PDF text,fw-bot,2026-12-18T16:24:51Z,https://github.com/odoo/odoo/pull/311814
